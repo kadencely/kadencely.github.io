@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpha Kappa Psi — Kadence Ly</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  background: #f0e6ff;
+  background-image: url('bg-aura.jpeg');
+  background-size: cover; background-position: center; background-attachment: fixed;
+  padding: 2rem 1.5rem 4rem;
+  position: relative;
+}
+body::before { content: ''; position: fixed; inset: 0; background: rgba(255,255,255,0.2); pointer-events: none; z-index: 0; }
+.page { position: relative; z-index: 1; max-width: 640px; margin: 0 auto; }
+
+.back { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: #7a5fa0; text-decoration: none; margin-bottom: 2rem; background: rgba(255,255,255,0.6); backdrop-filter: blur(8px); border: 1px solid rgba(180,150,220,0.35); border-radius: 20px; padding: 6px 14px; transition: background 0.2s; }
+.back:hover { background: rgba(255,255,255,0.85); }
+.back svg { width: 14px; height: 14px; }
+
+.page-header { text-align: center; margin-bottom: 2rem; }
+.page-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #b49de0; margin-bottom: 0.5rem; }
+.page-title { font-family: 'Playfair Display', serif; font-size: 32px; font-weight: 600; color: #2a1a4e; margin-bottom: 0.4rem; }
+.page-sub { font-size: 14px; color: #9070c0; margin-bottom: 1rem; }
+
+.intro-card {
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(200,180,240,0.45);
+  border-radius: 18px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 16px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #4a3a6a;
+  box-shadow: 0 2px 14px rgba(160,110,220,0.07);
+}
+
+.photo-card {
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(200,180,240,0.45);
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 14px rgba(160,110,220,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.photo-card:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(160,110,220,0.16); }
+
+.photo-wrap { width: 100%; height: 260px; overflow: hidden; }
+.photo-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform 0.4s; }
+.photo-card:hover .photo-wrap img { transform: scale(1.03); }
+
+.photo-body { padding: 1.1rem 1.4rem; }
+.photo-tag { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #b49de0; margin-bottom: 4px; }
+.photo-title { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 600; color: #2a1a4e; margin-bottom: 4px; }
+.photo-desc { font-size: 13px; line-height: 1.6; color: #7a68a0; }
+
+.star { position: fixed; font-size: 16px; color: rgba(180,130,230,0.4); pointer-events: none; user-select: none; z-index: 0; }
+</style>
+</head>
+<body>
+<span class="star" style="top:5%; left:6%;">✦</span>
+<span class="star" style="top:20%; right:5%; font-size:11px;">✦</span>
+<span class="star" style="bottom:18%; left:4%; font-size:10px;">✦</span>
+<span class="star" style="bottom:9%; right:8%;">✦</span>
+
+<div class="page">
+  <a href="index.html" class="back">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    Back
+  </a>
+
+  <div class="page-header">
+    <p class="page-eyebrow">Fraternity</p>
+    <h1 class="page-title">Alpha Kappa Psi</h1>
+    <p class="page-sub">Pi Rho Chapter · Cal Poly SLO</p>
+  </div>
+
+  <div class="intro-card">
+    I'm a proud member of Alpha Kappa Psi, the oldest and largest professional business fraternity in the world. Here's a look at some of what we've been up to. ✦
+  </div>
+
+  <div class="photo-card">
+    <div class="photo-wrap"><img src="akpsi-rush.JPG" alt="Kadence helping a rushee review their resume during Winter Rush"></div>
+    <div class="photo-body">
+      <p class="photo-tag">Winter Rush</p>
+      <p class="photo-title">Resume & Elevator Pitch Workshop</p>
+      <p class="photo-desc">Working one-on-one with prospective members during Rush Week — reviewing resumes and helping them sharpen their elevator pitches.</p>
+    </div>
+  </div>
+
+  <div class="photo-card">
+    <div class="photo-wrap"><img src="akpsi-philanthropy.JPG" alt="Kadence and brothers at Burlingame High School philanthropy event"></div>
+    <div class="photo-body">
+      <p class="photo-tag">Philanthropy</p>
+      <p class="photo-title">Burlingame High School Workshop</p>
+      <p class="photo-desc">Visited Burlingame High School with a few of my brothers to lead an elevator pitch and professional development workshop for students.</p>
+    </div>
+  </div>
+
+  <div class="photo-card">
+    <div class="photo-wrap"><img src="akpsi-yosemite.JPG" alt="AKPsi brothers at Yosemite winter retreat"></div>
+    <div class="photo-body">
+      <p class="photo-tag">Winter Retreat</p>
+      <p class="photo-title">Yosemite</p>
+      <p class="photo-desc">Bonded with my brothers on a winter retreat to Yosemite — hiking through the snow, taking in the views, and making some of my favorite memories so far.</p>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

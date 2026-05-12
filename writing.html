@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Writing — Kadence Ly</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  background: #f0e6ff;
+  background-image: url('bg-aura.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 2rem 1.5rem 4rem;
+  position: relative;
+}
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background: rgba(255,255,255,0.2);
+  pointer-events: none; z-index: 0;
+}
+
+.page { position: relative; z-index: 1; max-width: 640px; margin: 0 auto; }
+
+/* back */
+.back {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 500;
+  color: #7a5fa0;
+  text-decoration: none;
+  margin-bottom: 2rem;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(180,150,220,0.35);
+  border-radius: 20px;
+  padding: 6px 14px;
+  transition: background 0.2s;
+}
+.back:hover { background: rgba(255,255,255,0.85); }
+.back svg { width: 14px; height: 14px; }
+
+/* header */
+.page-header { text-align: center; margin-bottom: 2.5rem; }
+.page-eyebrow {
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: #b49de0; margin-bottom: 0.5rem;
+}
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px; font-weight: 600;
+  color: #2a1a4e; margin-bottom: 0.5rem;
+}
+.page-sub { font-size: 14px; color: #9070c0; }
+
+/* cards */
+.article-list { display: flex; flex-direction: column; gap: 10px; }
+
+.article-card {
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(200,180,240,0.45);
+  border-radius: 16px;
+  padding: 1.1rem 1.4rem;
+  text-decoration: none;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 12px rgba(160,110,220,0.08);
+}
+.article-card:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 6px 24px rgba(160,110,220,0.16);
+}
+
+.card-left { flex: 1; }
+.card-type {
+  font-size: 10px; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: #b49de0; margin-bottom: 3px;
+}
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px; font-weight: 600;
+  color: #2a1a4e; line-height: 1.35;
+  margin-bottom: 3px;
+}
+.card-date { font-size: 11px; color: #9c82c4; }
+
+.card-arrow {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: rgba(180,150,240,0.15);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: background 0.2s;
+}
+.article-card:hover .card-arrow { background: rgba(180,150,240,0.3); }
+.card-arrow svg { width: 12px; height: 12px; color: #7a50c0; }
+
+.star { position: fixed; font-size: 16px; color: rgba(180,130,230,0.4); pointer-events: none; user-select: none; z-index: 0; }
+</style>
+</head>
+<body>
+<span class="star" style="top:6%; left:5%;">✦</span>
+<span class="star" style="top:18%; right:6%; font-size:11px;">✦</span>
+<span class="star" style="bottom:15%; left:4%; font-size:11px;">✦</span>
+<span class="star" style="bottom:8%; right:7%;">✦</span>
+
+<div class="page">
+  <a href="index.html" class="back">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    Back
+  </a>
+
+  <div class="page-header">
+    <p class="page-eyebrow">Published Work</p>
+    <h1 class="page-title">Writing</h1>
+    <p class="page-sub">19 articles · The Nexus</p>
+  </div>
+
+  <div class="article-list">
+
+    <a href="https://docs.google.com/document/d/1HczANxpDHE6AU02lt8q19_OcqyABOcFnAqUePdCUJ8E/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Klooby Snacks: A Senior Publishes Her First Book</p><p class="card-date">January 2025</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1KFN8U1ygoH9qBsAp8Psk1LIKWdcZmEtreUg8Y2IuTo4/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Every 15 Minutes</p><p class="card-date">February 2025</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/13MHsfAQNZnZk3a5aFTokhMOtLfP74XWC2oKS0zJDzmE/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Miss Vietnam: One Senior's Journey Through a Pageant</p><p class="card-date">January 2024</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1U73UNQ6k7QSFdwqeiXa3amGzCH9Drgb6QCrAT787mWE/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Self-Expression Through Piercings</p><p class="card-date">February 2024</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/118Er7HLquQHG3GxPGkPEQQJnbNngbesZzAJDjDJMM-s/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Life at La Vida: Seniors at a Retirement Home Job</p><p class="card-date">November 2024</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1hyy0YFPDNMwzyciNkz_QWPddGsioc2Suho3UjkGa_hw/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Sports Feature</p><p class="card-title">The Mental Game: Sofi Schmitt on Golf & Finding Joy</p><p class="card-date">October 2024</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1kMB7NbmvqpIQuLvc-NOZcwXPwr7UbH8WrKUingkVkKI/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Inside the School Psychologist's Office</p><p class="card-date">October 2024</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1uI___2qw1Q2PjXKMa6kHB5wWY6Cm3NgkpUoJNkmgQwk/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Bronze at Nationals: Alex Do's Karate Journey</p><p class="card-date">December 2024</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1KB-LobRcTg8xTZfz7tOZVxL3JvJhLUqZClx-UYx0fmI/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Nick Flies a Plane</p><p class="card-date">August 2023</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1aglqjp4zX-C57jRD9BIC7qpwKORV41lAiW5AXCSqyBs/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Starting Over: The Transfer Student Experience</p><p class="card-date">August 2023</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1I643jMe4bGKFzOIC5rcVajH2aAM1v0sy15G_FUiCEpg/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Growing Up with Deaf Parents</p><p class="card-date">September 2023</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1L8PxwlLsOj661t_VWiCU6QkqvdS9F60PQMaNqowidr0/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Ranked Top 20 in the State — Started Two Years Ago</p><p class="card-date">October 2023</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/13dKo-8_pOys3a-aq_QDXhu_2qRDoUxKtmXwAmylJy8I/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">High Schoolers Run a Political Science Summer Camp</p><p class="card-date">August 2022</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1VcVbAERRoCVv85UjBAfsRneYdTv8FSoZMsPGCFnRVl8/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Sports Feature</p><p class="card-title">Sisters on the Field</p><p class="card-date">March 2022</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1N7ct6FT20zOOeAEkC06IIKZSjJFkROiv4hdy8EOKXsU/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Alumni Feature</p><p class="card-title">From Yearbook to Environmental Law: Will Mumby</p><p class="card-date">December 2021</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/14gM4Kkwa5ItuiYydyBsPb4U5YfLRguqa30xn29qqvWk/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Feature</p><p class="card-title">Second Place at FTC World Championships</p><p class="card-date">April 2022</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/1edFyhLjIH1KT4lBdcxYCXjVRjyAUIC4lJrmtu2WYnjs/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Sports Feature</p><p class="card-title">Twin Roller Hockey Players on Fourteen Years Together</p><p class="card-date">November 2022</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+    <a href="https://docs.google.com/document/d/10q8QUr2i-PkcBRHJgKQOyKaEWEb1efkFEHywt9Z7Snk/edit" target="_blank" class="article-card">
+      <div class="card-left"><p class="card-type">Sports Feature</p><p class="card-title">CIF Beach Volleyball: Going from Club to Division I</p><p class="card-date">April 2022</p></div>
+      <div class="card-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+    </a>
+
+  </div>
+</div>
+</body>
+</html>
