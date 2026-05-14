@@ -4,256 +4,95 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kadence Ly</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { height: 100%; }
-
 body {
   font-family: 'DM Sans', sans-serif;
   min-height: 100vh;
-  background: #f0e6ff;
-  background-image: url('bg-aura.jpeg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem;
-  position: relative;
+  background: #FAF7F2;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 2.5rem 2rem;
 }
+.page { width: 100%; max-width: 460px; }
 
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background: rgba(255,255,255,0.18);
-  pointer-events: none;
-  z-index: 0;
-}
-
-.page { position: relative; z-index: 1; width: 100%; max-width: 480px; text-align: center; }
-
-/* ── HEADER ── */
+.hero { text-align: center; margin-bottom: 2.5rem; }
 .avatar-ring {
-  width: 110px; height: 110px;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 3px solid rgba(255,255,255,0.85);
-  box-shadow: 0 4px 30px rgba(180,130,230,0.35);
-  margin: 0 auto 1.25rem;
+  width: 108px; height: 108px; border-radius: 50%; overflow: hidden;
+  border: 3px solid #FAF7F2; outline: 2px solid rgba(196,113,74,0.25);
+  box-shadow: 0 4px 24px rgba(196,113,74,0.15); margin: 0 auto 1.25rem;
 }
 .avatar-ring img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.name { font-family: 'Lora', serif; font-size: 32px; font-weight: 600; color: #1E1A16; margin-bottom: 0.3rem; }
+.tagline { font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #C4714A; margin-bottom: 1rem; }
+.bio { font-size: 14px; line-height: 1.75; color: #4A423A; max-width: 360px; margin: 0 auto 1.5rem; }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.chip { font-size: 11.5px; font-weight: 500; padding: 4px 12px; border-radius: 20px; background: #FFFDF9; color: #7A3D25; border: 1px solid rgba(196,113,74,0.2); }
 
-.name {
-  font-family: 'Playfair Display', serif;
-  font-size: 36px;
-  font-weight: 600;
-  color: #2a1a4e;
-  margin-bottom: 0.3rem;
-  letter-spacing: -0.01em;
-}
-
-.tagline {
-  font-size: 14px;
-  font-weight: 400;
-  color: #7a5fa0;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-bottom: 0.75rem;
-}
-
-.bio {
-  font-size: 14px;
-  line-height: 1.75;
-  color: #5a4478;
-  max-width: 380px;
-  margin: 0 auto 2rem;
-}
-
-/* ── CHIPS ── */
-.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 2.5rem; }
-.chip {
-  font-size: 11.5px;
-  font-weight: 500;
-  padding: 5px 13px;
-  border-radius: 20px;
-  background: rgba(255,255,255,0.65);
-  color: #6244a0;
-  border: 1px solid rgba(180,150,220,0.4);
-  backdrop-filter: blur(6px);
-}
-
-/* ── NAV CARDS ── */
-.nav-grid { display: flex; flex-direction: column; gap: 12px; margin-bottom: 2.5rem; }
-
+.nav-grid { display: flex; flex-direction: column; gap: 10px; margin: 2rem 0; }
 .nav-card {
-  background: rgba(255,255,255,0.72);
-  backdrop-filter: blur(14px);
-  border: 1px solid rgba(200,180,240,0.5);
-  border-radius: 18px;
-  padding: 1.25rem 1.75rem;
-  text-decoration: none;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
-  box-shadow: 0 2px 16px rgba(170,120,230,0.1);
+  background: #FFFDF9; border: 1px solid rgba(196,113,74,0.18); border-radius: 16px;
+  padding: 1.1rem 1.4rem; text-decoration: none;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  box-shadow: 0 2px 10px rgba(196,113,74,0.07);
 }
-.nav-card:hover {
-  transform: translateY(-3px);
-  background: rgba(255,255,255,0.88);
-  box-shadow: 0 8px 28px rgba(170,120,230,0.2);
-}
+.nav-card:hover { transform: translateY(-2px); box-shadow: 0 6px 22px rgba(196,113,74,0.14); border-color: rgba(196,113,74,0.4); }
+.nav-num { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #C4714A; opacity: 0.6; margin-bottom: 2px; }
+.nav-title { font-family: 'Lora', serif; font-size: 17px; font-weight: 600; color: #1E1A16; }
+.nav-sub { font-size: 12px; color: #8A7E74; margin-top: 2px; }
+.nav-arrow { width: 34px; height: 34px; border-radius: 50%; background: rgba(196,113,74,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background 0.2s; }
+.nav-card:hover .nav-arrow { background: rgba(196,113,74,0.22); }
+.nav-arrow svg { width: 13px; height: 13px; color: #C4714A; }
 
-.nav-card-left { text-align: left; }
-.nav-card-num {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #b49de0;
-  margin-bottom: 3px;
-}
-.nav-card-title {
-  font-family: 'Playfair Display', serif;
-  font-size: 18px;
-  font-weight: 600;
-  color: #2a1a4e;
-}
-.nav-card-sub {
-  font-size: 12px;
-  color: #9070c0;
-  margin-top: 2px;
-}
-
-.nav-card-arrow {
-  width: 36px; height: 36px;
-  border-radius: 50%;
-  background: rgba(180,150,240,0.18);
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-  transition: background 0.2s;
-}
-.nav-card:hover .nav-card-arrow { background: rgba(180,150,240,0.35); }
-.nav-card-arrow svg { width: 14px; height: 14px; color: #7a50c0; }
-
-/* ── CONTACT ── */
-.contact-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
-.contact-pill {
-  display: flex; align-items: center; gap: 6px;
-  font-size: 12px;
-  color: #7a5fa0;
-  background: rgba(255,255,255,0.6);
-  border: 1px solid rgba(180,150,220,0.35);
-  border-radius: 20px;
-  padding: 6px 14px;
-  text-decoration: none;
-  backdrop-filter: blur(6px);
-  transition: background 0.2s;
-}
-.contact-pill:hover { background: rgba(255,255,255,0.85); }
-.contact-pill svg { width: 13px; height: 13px; }
-
-/* ── DECORATIVE STARS ── */
-.star {
-  position: fixed;
-  font-size: 18px;
-  color: rgba(180,130,230,0.45);
-  pointer-events: none;
-  user-select: none;
-  z-index: 0;
-}
-
-@media (max-width: 500px) {
-  .name { font-size: 28px; }
-  .nav-card-title { font-size: 16px; }
-}
+.contact-row { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.contact-pill { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #4A423A; background: #FFFDF9; border: 1px solid rgba(196,113,74,0.2); border-radius: 20px; padding: 6px 13px; text-decoration: none; transition: border-color 0.2s, color 0.2s; }
+.contact-pill:hover { border-color: #C4714A; color: #C4714A; }
+.contact-pill svg { width: 12px; height: 12px; }
 </style>
 </head>
 <body>
-
-<!-- Decorative stars -->
-<span class="star" style="top:8%; left:7%;">✦</span>
-<span class="star" style="top:15%; right:9%; font-size:12px;">✦</span>
-<span class="star" style="bottom:20%; left:5%; font-size:12px;">✦</span>
-<span class="star" style="bottom:12%; right:8%;">✦</span>
-<span class="star" style="top:45%; left:3%; font-size:10px;">✦</span>
-<span class="star" style="top:60%; right:4%; font-size:10px;">✦</span>
-
 <div class="page">
-
-  <!-- Header -->
-  <div class="avatar-ring">
-    <img src="headshot.JPG" alt="Kadence Ly">
-  </div>
-  <h1 class="name">Kadence Ly</h1>
-  <p class="tagline">Business · Cal Poly SLO</p>
-  <p class="bio">First-year Business Administration student seeking internships at innovative, fast-growing organizations where I can think creatively, take initiative, and make a real impact.</p>
-
-  <div class="chips">
-    <span class="chip">Alpha Kappa Psi</span>
-    <span class="chip">Writer & Editor</span>
-    <span class="chip">CapCut</span>
-    <span class="chip">Beach · Runs · New Foods</span>
+  <div class="hero">
+    <div class="avatar-ring"><img src="headshot.JPG" alt="Kadence Ly"></div>
+    <h1 class="name">Kadence Ly</h1>
+    <p class="tagline">Business · Cal Poly SLO</p>
+    <p class="bio">First-year Business Administration student seeking internships at innovative, fast-growing organizations where I can think creatively, take initiative, and make a real impact. In my free time, I like to spend time at the beach, go on runs, and try new foods!</p>
+    <div class="chips">
+      <span class="chip">Alpha Kappa Psi</span>
+      <span class="chip">Writer & Editor</span>
+      <span class="chip">CapCut</span>
+      <span class="chip">Beach · Runs · New Foods</span>
+    </div>
   </div>
 
-  <!-- Navigation -->
   <div class="nav-grid">
-
     <a href="writing.html" class="nav-card">
-      <div class="nav-card-left">
-        <p class="nav-card-num">01</p>
-        <p class="nav-card-title">Writing</p>
-        <p class="nav-card-sub">19 articles · The Nexus</p>
-      </div>
-      <div class="nav-card-arrow">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </div>
+      <div><p class="nav-num">01</p><p class="nav-title">Writing</p><p class="nav-sub">19 articles · The Nexus</p></div>
+      <div class="nav-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
     </a>
-
     <a href="resume.html" class="nav-card">
-      <div class="nav-card-left">
-        <p class="nav-card-num">02</p>
-        <p class="nav-card-title">Resume</p>
-        <p class="nav-card-sub">Experience, skills & awards</p>
-      </div>
-      <div class="nav-card-arrow">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </div>
+      <div><p class="nav-num">02</p><p class="nav-title">Resume</p><p class="nav-sub">Experience, skills & awards</p></div>
+      <div class="nav-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
     </a>
-
     <a href="akpsi.html" class="nav-card">
-      <div class="nav-card-left">
-        <p class="nav-card-num">03</p>
-        <p class="nav-card-title">Alpha Kappa Psi</p>
-        <p class="nav-card-sub">Pi Rho Chapter · Cal Poly SLO</p>
-      </div>
-      <div class="nav-card-arrow">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </div>
+      <div><p class="nav-num">03</p><p class="nav-title">Alpha Kappa Psi</p><p class="nav-sub">Pi Rho Chapter · Cal Poly SLO</p></div>
+      <div class="nav-arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
     </a>
-
   </div>
 
-  <!-- Contact -->
   <div class="contact-row">
     <a href="mailto:lykadence07@gmail.com" class="contact-pill">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-      Email
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email
     </a>
     <a href="tel:6197884150" class="contact-pill">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      Phone
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Phone
     </a>
     <a href="https://www.linkedin.com/in/kadence-ly-5b9b75387" target="_blank" class="contact-pill">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-      LinkedIn
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn
     </a>
   </div>
-
 </div>
 </body>
 </html>
